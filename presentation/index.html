@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Презентация брендбука WAFE — четыре стихии, фирменный знак, суббренды, типографика и носители.">
+<meta name="theme-color" content="#0d142b">
+<title>Презентация брендбука — WAFE</title>
+<link rel="stylesheet" href="presentation.css">
+<script src="presentation.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">К презентации</a>
+<header class="site-header">
+  <div class="shell bar">
+    <a href="../" class="brand"><img src="media/wordmark.png" alt="WAFE" width="100" height="22"><span>Книга бренда</span></a>
+    <nav aria-label="Разделы брендбука">
+      <a href="../#catalog">Каталог</a><a href="../#rules">Правила</a><a href="../#fonts">Шрифты</a><a href="./" aria-current="page">Презентация</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="shell hero-layout">
+      <div class="hero-copy">
+        <p class="eyebrow">Презентация брендбука · 2026</p>
+        <h1 id="title">Четыре стихии.<br>Один подход.</h1>
+        <p class="intro">От идеи комфортной среды до визуальной системы WAFE. Знак, пять направлений и правила применения на носителях.</p>
+        <div class="hero-actions"><a class="cta" href="#brand">Смотреть презентацию <span aria-hidden="true">↓</span></a><button class="soft-button" id="motion" type="button" hidden>Остановить анимацию</button></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="media/water.webp" alt="" width="752" height="1100" fetchpriority="high"><img src="media/air.webp" alt="" width="752" height="1100" fetchpriority="high">
+        <img src="media/fire.webp" alt="" width="752" height="1100" fetchpriority="high"><img src="media/earth.webp" alt="" width="752" height="1100" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+  <div class="chapters">
+    <nav class="shell chapter-links" aria-label="Главы презентации">
+      <a href="#brand">О бренде</a><a href="#elements">Стихии</a><a href="#identity">Знак</a><a href="#divisions">Суббренды</a><a href="#style">Стиль</a><a href="#print">Носители</a><a href="#digital">Digital</a>
+    </nav>
+  </div>
+  <section class="chapter shell story" id="brand">
+    <div class="heading reveal"><p class="eyebrow">Позиционирование</p><h2>Улучшаем качество жизни</h2></div>
+    <div class="story-grid reveal">
+      <div><p class="lead">WAFE подбирает и поставляет климатическое оборудование и бытовую технику для жилых и коммерческих пространств, а также сопровождает оборудование в эксплуатации.</p><p>Миссия бренда — делать среду удобной для жизни и работы. В работе это означает поставку и монтаж в согласованные сроки, соблюдение требований проекта и поддержку после покупки.</p></div>
+      <div class="values"><h3>Принципы работы</h3><ul><li>Уважение</li><li>Профессионализм</li><li>Ответственность</li><li>Командность</li><li>Постоянное развитие</li></ul></div>
+    </div>
+  </section>
+  <section class="chapter elements" id="elements">
+    <div class="shell">
+      <div class="heading reveal"><p class="eyebrow">Философия WAFE</p><h2>Четыре стихии</h2><p class="lead">Стихии объясняют, как разные группы оборудования формируют комфортную среду.</p></div>
+      <div class="elements-tabs" id="element-tabs" aria-label="Выберите стихию" hidden></div>
+      <div class="elements-panels">
+        <article class="element-panel" id="water" data-element="Вода">
+          <img src="media/water.webp" alt="Буква W из воды" width="752" height="1100" loading="lazy">
+          <div class="element-copy" style="--element-accent:#8bd1ff"><p class="eyebrow">W · Water</p><h3>Вода</h3><p class="lead">Движение и баланс</p><p>Водные контуры помогают поддерживать температуру и стабильную работу системы.</p><p class="element-products">Котлы, водонагреватели, фанкойлы, чиллеры и тепловые насосы.</p></div>
+        </article>
+        <article class="element-panel" id="air" data-element="Воздух">
+          <img src="media/air.webp" alt="Буква A из облаков" width="752" height="1100" loading="lazy">
+          <div class="element-copy" style="--element-accent:#ccdcff"><p class="eyebrow">A · Air</p><h3>Воздух</h3><p class="lead">Свежесть и лёгкость</p><p>Климат ощущается в температуре, влажности и чистоте воздуха.</p><p class="element-products">Кондиционеры, вентиляция, осушители, увлажнители, очистители и мойки воздуха.</p></div>
+        </article>
+        <article class="element-panel" id="fire" data-element="Огонь">
+          <img src="media/fire.webp" alt="Буква F в языках пламени" width="752" height="1100" loading="lazy">
+          <div class="element-copy" style="--element-accent:#ffb16f"><p class="eyebrow">F · Fire</p><h3>Огонь</h3><p class="lead">Энергия и тепло</p><p>Тепло делает пространство уютным и помогает поддерживать комфорт в холодное время.</p><p class="element-products">Электрокамины, конвекторы, инфракрасные обогреватели, тепловые завесы, пушки и тепловентиляторы.</p></div>
+        </article>
+        <article class="element-panel" id="earth" data-element="Земля">
+          <img src="media/earth.webp" alt="Буква E, покрытая растительностью" width="752" height="1100" loading="lazy">
+          <div class="element-copy" style="--element-accent:#b9da9c"><p class="eyebrow">E · Earth</p><h3>Земля</h3><p class="lead">Опора в повседневной жизни</p><p>Техника для дома формирует удобное пространство и поддерживает повседневные привычки.</p><p class="element-products">Крупная, мелкая и встраиваемая бытовая техника.</p></div>
+        </article>
+      </div>
+      <p class="source"><a href="https://wafes.ru/">Философия и изображения стихий · wafes.ru</a></p>
+    </div>
+  </section>
+  <section class="chapter shell" id="identity">
+    <div class="heading reveal"><p class="eyebrow">Логотип и символ</p><h2>Волна как знак движения</h2><p class="lead">В геометрии знака соединяются буква W и движение воды. Форму сохраняют в цветной, одноцветной и чёрно-белой версиях.</p></div>
+    <div class="identity-grid reveal">
+      <figure class="board flat"><img src="../downloads/symbol/color/base/gradient/symbol.png" alt="Основной градиентный знак WAFE" width="1818" height="930"><figcaption>Фирменный символ</figcaption></figure>
+      <figure class="board vertical-lockup">
+        <div><img class="mark" src="../downloads/symbol/color/base/gradient/symbol.png" alt="" width="1818" height="930"><img class="wordmark" src="media/wordmark.png" alt="WAFE"><span>улучшаем качество жизни</span></div><figcaption>Вертикальная композиция из книги бренда</figcaption>
+      </figure>
+    </div>
+    <div class="identity-grid material-grid reveal">
+      <figure class="board patterned"><div class="effect-mark white-mark" aria-hidden="true"></div><figcaption>Паттерн на основе повторяющегося знака</figcaption></figure>
+      <figure class="board glass"><div class="effect-mark glass-mark" aria-hidden="true"></div><figcaption>Digital Glass · акцент для цифровых материалов</figcaption></figure>
+      <figure class="board metal"><div class="effect-mark metal-mark" aria-hidden="true"></div><figcaption>Металлическое исполнение · пример для носителя</figcaption></figure>
+    </div>
+    <div class="rule-summary reveal">
+      <div><h3>Пропорции и охранное поле</h3><p>Масштабируйте логотип равномерно. Оставляйте со всех сторон отступ не меньше высоты «A» в логотипе. Проверяйте контраст, читаемость слогана и бейджа в конечном размере.</p></div>
+      <div><h3>Фон и эффекты</h3><p>Используйте утверждённую цветовую версию для конкретного фона. Стекло, металл и паттерн служат иллюстрациями для носителей. Для стандартных макетов берите плоский исходник.</p></div>
+      <a class="text-link" href="../#rules">Все правила применения →</a>
+    </div>
+  </section>
+  <section class="chapter divisions" id="divisions">
+    <div class="shell">
+      <div class="heading reveal"><p class="eyebrow">Система суббрендов</p><h2>Один бренд. Пять направлений.</h2><p class="lead">Основная горизонтальная композиция подходит для общих материалов WAFE. Для отдельного направления предусмотрена компактная версия с бейджем.</p></div>
+      <div class="direction-grid reveal">
+        <article style="--swatch:#9B2727"><div><strong>Home</strong><span>#9B2727</span></div><img src="../downloads/symbol_with_logo_badge/color/home/onecolor/symbol.png" alt="Логотип WAFE Home" loading="lazy"><p>Бытовая техника</p></article>
+        <article style="--swatch:#11754A"><div><strong>Service</strong><span>#11754A</span></div><img src="../downloads/symbol_with_logo_badge/color/service/onecolor/symbol.png" alt="Логотип WAFE Service" loading="lazy"><p>Сервис климатической техники</p></article>
+        <article style="--swatch:#0087D2"><div><strong>Store</strong><span>#0087D2</span></div><img src="../downloads/symbol_with_logo_badge/color/store/onecolor/symbol.png" alt="Логотип WAFE Store" loading="lazy"><p>Розничная и онлайн-продажа</p></article>
+        <article style="--swatch:#989FA7"><div><strong>System</strong><span>#989FA7</span></div><img src="../downloads/symbol_with_logo_badge/color/system/onecolor/symbol.png" alt="Логотип WAFE System" loading="lazy"><p>Инженерные системы</p></article>
+        <article style="--swatch:#4A20BC"><div><strong>Trade</strong><span>#4A20BC</span></div><img src="../downloads/symbol_with_logo_badge/color/trade/onecolor/symbol.png" alt="Логотип WAFE Trade" loading="lazy"><p>Оптовые поставки климатической техники</p></article>
+      </div>
+      <div class="construction reveal">
+        <div><h3>Как строится бейдж</h3><p>Название размещается над логотипом, а базовые линии сохраняют положение логотипа и слогана. Названия могут быть на русском и английском. В приложенной схеме для названия указан SF Pro Bold.</p></div>
+        <figure class="construction-visual"><div class="construction-line"></div><img src="../downloads/symbol_with_logo_badge/color/system/onecolor/symbol.png" alt="Логотип System на направляющих" loading="lazy"><div class="construction-line"></div><figcaption>Схема на примере System</figcaption></figure>
+      </div>
+      <a class="text-link" href="../#catalog">Найти логотипы в каталоге →</a>
+    </div>
+  </section>
+  <section class="chapter shell" id="style">
+    <div class="heading reveal"><p class="eyebrow">Цвет, типографика и фотостиль</p><h2>Визуальный язык</h2><p class="lead">Тёмно-синий, белый и чёрный формируют основу. Акцент направления, фотография и паттерн помогают выстроить иерархию.</p></div>
+    <div class="style-palette reveal">
+      <div class="navy"><strong>Основной</strong><span>#181A3A</span></div><div class="light"><strong>Белый</strong><span>#FFFFFF</span></div><div class="black"><strong>Чёрный</strong><span>#000000</span></div>
+    </div>
+    <div class="type-grid reveal">
+      <article class="museo"><strong>Аа</strong><h3>Museo Sans Cyrl</h3><p>300, 500 и 700 для фирменных коммуникаций, от подписи до заголовка.</p></article>
+      <article class="futura"><strong>Аа</strong><h3>Futura Cyrillic</h3><p>Заголовки, баннеры и акценты на сайтах и в рекламе.</p></article>
+      <article class="arial"><strong>Аа</strong><h3>Arial Cyr</h3><p>Regular и Bold для корпоративной документации.</p></article>
+    </div>
+    <div class="editorial reveal"><div><h3>Иерархия и композиция</h3><p>Давайте заголовку больше пространства. Используйте ровную сетку, простую геометрию и ясный порядок чтения. В макете рекламы сохраняйте один главный акцент.</p></div><div><h3>Пространство и фактуры</h3><p>Показывайте оборудование в понятном контексте. Используйте естественный свет и крупные детали материалов. Вода, воздух, огонь и земля могут появляться как образы соответствующей стихии.</p></div></div>
+    <a class="text-link" href="../#fonts">Скачать фирменные шрифты →</a>
+  </section>
+  <section class="chapter print" id="print">
+    <div class="shell">
+      <div class="heading reveal"><p class="eyebrow">Корпоративные носители</p><h2>От визитки до документа</h2><p class="lead">Визитка, бланк и договор используют одну логику: логотип на заметной позиции, ясная иерархия и тонкая фирменная линия.</p></div>
+      <div class="stationery reveal">
+        <figure class="business-cards" aria-label="Обезличенный макет лицевой и обратной стороны визитки">
+          <div class="business-card back" aria-hidden="true"><img src="media/wordmark.png" alt=""></div>
+          <div class="business-card front" aria-hidden="true"><img src="../downloads/symbol_with_logo/color/base/gradient/symbol.png" alt=""><div><b>Имя Фамилия</b><span>Должность</span><span>wafes.ru</span></div></div>
+          <figcaption>Двусторонняя визитка</figcaption>
+        </figure>
+        <figure class="paperwork" aria-label="Схемы оформления первой и последней страниц договора и бланка System">
+          <div class="sheets" aria-hidden="true">
+            <div class="sheet"><img src="../downloads/symbol_with_logo/color/base/gradient/symbol.png" alt=""><b>ДОГОВОР</b><div></div><span>Первая страница</span></div>
+            <div class="sheet"><img src="../downloads/symbol_with_logo/color/base/gradient/symbol.png" alt=""><b>РЕКВИЗИТЫ</b><div></div><span>Последняя страница</span></div>
+            <div class="sheet system-sheet"><img src="../downloads/symbol_with_logo_badge/color/system/onecolor/symbol.png" alt=""><b>БЛАНК</b><div></div><span>Версия System</span></div>
+          </div>
+          <figcaption>Договор, бланк и версия для суббренда</figcaption>
+        </figure>
+      </div>
+      <div class="heading secondary-heading reveal"><h3>Примеры применения по направлениям</h3><p>Концептуальные визуализации для материалов, упаковки и маркировки.</p></div>
+      <div class="applications reveal">
+        <figure><div class="application-visual" data-division="home"><img src="media/concept-home.webp" alt="Климатическое оборудование в домашней обстановке" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/home/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Home · карточка товара</figcaption></figure>
+        <figure><div class="application-visual" data-division="service"><img src="media/concept-service.webp" alt="Инструменты на рабочей поверхности" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/service/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Service · сервисная карточка</figcaption></figure>
+        <figure><div class="application-visual" data-division="store"><img src="media/concept-store.webp" alt="Розничная упаковка" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/store/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Store · упаковка</figcaption></figure>
+        <figure><div class="application-visual" data-division="system"><img src="media/concept-system.webp" alt="Инженерное оборудование" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/system/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>System · паспорт оборудования</figcaption></figure>
+        <figure><div class="application-visual" data-division="trade"><img src="media/concept-trade.webp" alt="Транспортная коробка" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/trade/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Trade · маркировка отправления</figcaption></figure>
+      </div>
+      <a class="text-link" href="../#rules">Больше примеров в правилах →</a>
+    </div>
+  </section>
+  <section class="chapter shell" id="digital">
+    <div class="heading reveal"><p class="eyebrow">Реклама, digital и презентации</p><h2>Один язык на разных экранах</h2><p class="lead">Адаптируйте композицию под формат: экран сайта, рекламный баннер, публикацию в соцсетях или презентацию.</p></div>
+    <div class="digital-visual reveal">
+      <figure class="desktop"><img src="media/site-desktop.webp" alt="Онлайн-брендбук WAFE с интерактивным кругом направлений" width="1120" height="821" loading="lazy"></figure>
+      <figure class="phone"><img src="media/site-phone.webp" alt="Каталог вариантов логотипа на экране телефона" width="681" height="1350" loading="lazy"></figure>
+    </div>
+    <div class="digital-guide editorial reveal">
+      <div><h3>Веб и соцсети</h3><p>Проверяйте читаемость на узком экране, сохраняйте контраст и оставляйте место для текста и действий. Для заставок и крупных акцентов подходит паттерн или Digital Glass.</p></div>
+      <div><h3>Шаблоны и презентации</h3><p>Используйте единую сетку, согласованные отступы и уровни заголовков. Перед публикацией проверьте логотип, слоган и подписи в конечном масштабе.</p></div>
+    </div>
+  </section>
+  <footer class="closing">
+    <div class="shell reveal"><p class="eyebrow">Единый стиль WAFE</p><h2>Материалы для работы</h2><p>В каталоге доступны 40 вариантов айдентики. Выберите направление, композицию и формат файла.</p><div class="hero-actions"><a class="cta" href="../#catalog">Открыть каталог</a><a class="soft-button" href="../#rules">Правила</a><a class="soft-button" href="../#fonts">Шрифты</a><a class="soft-button" href="#main">В начало ↑</a></div></div>
+  </footer>
+</main>
+</body>
+</html>
