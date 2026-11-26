@@ -250,7 +250,7 @@ dialog .status { position: static; margin-top: 9px; }
 .type-preview { color: var(--text); font-size: 1.35rem; line-height: 1.22; margin-block: 9px; }
 .type-glyphs { font-size: .88rem; margin-bottom: 9px; }
 .type-status { font-size: .78rem; margin-block: 9px; }
-.type-sample button { min-height: 38px; padding: 5px 9px; font-size: .78rem; }
+.type-sample button, .type-sample .action { min-height: 38px; padding: 5px 9px; font-size: .78rem; }
 @media (max-width: 760px) {
   .direction-panel { grid-template-columns: 1fr; gap: 8px; padding-block: 14px; }
   .direction-detail { min-height: 0; }
@@ -309,7 +309,7 @@ dialog .status { position: static; margin-top: 9px; }
     <p class="guidance">Правила работы с логотипами, цветом и типографикой WAFE.</p>
     <div class="rules">
       <article class="rule-card"><h3>Композиция</h3><p>Для общих материалов используйте основной знак или знак с логотипом. Для материалов направления выбирайте готовый логотип с соответствующим бейджем.</p></article>
-      <article class="rule-card"><h3>Типографика</h3><p>Для айдентики используйте Museo Sans Cyrl. Для документации предусмотрен Arial Regular и Bold. Futura PT дополняет материалы для сайтов и рекламы. <a href="#fonts">Смотреть шрифты</a>.</p></article>
+      <article class="rule-card"><h3>Типографика</h3><p>Для айдентики используйте Museo Sans Cyrl. Для документации предусмотрен Arial Regular и Bold. Futura дополняет материалы для сайтов и рекламы. <a href="#fonts">Смотреть шрифты</a>.</p></article>
       <article class="rule-card"><h3>Фон и читаемость</h3><p>Выбирайте спокойный фон с достаточным контрастом. На фотографии используйте свободный участок или однотонную подложку. Проверьте читаемость слогана в конечном размере.</p></article>
       <article class="rule-card"><h3>Палитра</h3><p>Используйте цвет направления из каталога. Для одноцветного применения берите готовую одноцветную или чёрно-белую версию, если она предусмотрена комплектом.</p></article>
       <article class="rule-card"><h3>Пропорции</h3><p>Масштабируйте композицию равномерно. Сохраняйте положение знака, бейджа и слогана. Избегайте растяжения, обводки и добавления эффектов.</p></article>
@@ -354,23 +354,23 @@ dialog .status { position: static; margin-top: 9px; }
   </div>
   <div id="fontsPage" hidden>
     <h1 id="fontsTitle" tabindex="-1">Фирменные шрифты</h1>
-    <p class="guidance">Откройте страницу поставщика, чтобы получить гарнитуру. Для офлайн-просмотра можно подключить свой файл OTF, TTF, WOFF или WOFF2. Он обрабатывается в браузере и доступен для скачивания в текущем сеансе.</p>
+    <p class="guidance">Скачайте нужное начертание в формате TTF или откройте свой файл для предпросмотра.</p>
     <div class="type-families">
       <section class="type-family" aria-labelledby="museoTitle">
         <h2 id="museoTitle">Museo Sans Cyrl</h2>
-        <p>Основная гарнитура для материалов фирменного стиля. Используйте начертания 300, 500 и 700.</p>
+        <p>Основная гарнитура для материалов фирменного стиля. Для фирменных материалов используйте 300, 500 и 700. Начертание 100 доступно в комплекте.</p>
         <a class="action" href="https://www.myfonts.com/collections/museo-sans-cyrillic-font-exljbris/" target="_blank" rel="noopener noreferrer">Получить Museo Sans Cyrl · MyFonts</a>
         <div id="museoSamples" class="type-samples"></div>
       </section>
       <section class="type-family" aria-labelledby="arialTitle">
-        <h2 id="arialTitle">Arial</h2>
+        <h2 id="arialTitle">Arial Cyr</h2>
         <p>Гарнитура для документации. Используйте Regular для основного текста, Bold для заголовков и выделений.</p>
         <a class="action" href="https://learn.microsoft.com/ru-ru/typography/font-list/arial" target="_blank" rel="noopener noreferrer">Сведения об Arial · Microsoft</a>
         <div id="arialSamples" class="type-samples"></div>
       </section>
       <section class="type-family" aria-labelledby="futuraTitle">
-        <h2 id="futuraTitle">Futura PT</h2>
-        <p>Дополнительная гарнитура для сайтов и рекламы. Кириллическая версия подходит для русскоязычных заголовков, баннеров и промостраниц. Book и Demi показаны как примеры.</p>
+        <h2 id="futuraTitle">Futura Cyrillic</h2>
+        <p>Дополнительная гарнитура для сайтов и рекламы. Кириллическая версия подходит для русскоязычных заголовков, баннеров и промостраниц. В комплекте доступны семь начертаний.</p>
         <a class="action" href="https://store.paratype.ru/catalog/font/pt/futura-pt" target="_blank" rel="noopener noreferrer">Получить Futura PT · Paratype</a>
         <div id="futuraSamples" class="type-samples"></div>
       </section>
@@ -672,21 +672,27 @@ selectDirection('system');
 const glyphs = 'Аа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ъъ Ыы Ьь Ээ Юю Яя · Aa Bb Cc Xx Yy Zz · 0123456789 · «!» № %';
 const fontSamples = {
   museo: [
-    ['300','Лёгкий текст и подписи',300,['Museo Sans Cyrl 300','MuseoSansCyrl-300']],
-    ['500','Основной текст и подзаголовки',500,['Museo Sans Cyrl 500','MuseoSansCyrl-500']],
-    ['700','Заголовки и акценты',700,['Museo Sans Cyrl 700','MuseoSansCyrl-700']]
+    ['100','Тонкое начертание',100,'MuseoSansCyrl100.ttf'],
+    ['300','Лёгкий текст и подписи',300,'MuseoSansCyrl300.ttf'],
+    ['500','Основной текст и подзаголовки',500,'MuseoSansCyrl500.ttf'],
+    ['700','Заголовки и акценты',700,'MuseoSansCyrl700.ttf']
   ],
   arial: [
-    ['Regular','Основной текст документации',400,['Arial','Arial Regular','ArialMT']],
-    ['Bold','Заголовки и выделения в документации',700,['Arial Bold','Arial-BoldMT']]
+    ['Regular','Основной текст документации',400,'ArialCyr-Regular.ttf'],
+    ['Bold','Заголовки и выделения в документации',700,'ArialCyr-Bold.ttf']
   ],
   futura: [
-    ['Book','Тексты и подписи на сайтах',400,['Futura PT Book','FuturaPT-Book']],
-    ['Demi','Заголовки, баннеры и промоматериалы',600,['Futura PT Demi','FuturaPT-Demi']]
+    ['Light','Лёгкое начертание',300,'FuturaCyrillicLight.ttf'],
+    ['Book','Тексты и подписи на сайтах',400,'FuturaCyrillicBook.ttf'],
+    ['Medium','Подзаголовки и короткие тексты',450,'FuturaCyrillicMedium.ttf'],
+    ['Demi','Заголовки и промоматериалы',500,'FuturaCyrillicDemi.ttf'],
+    ['Heavy','Выразительные заголовки',600,'FuturaCyrillicHeavy.ttf'],
+    ['Bold','Акценты и баннеры',700,'FuturaCyrillicBold.ttf'],
+    ['Extra Bold','Крупные рекламные акценты',800,'FuturaCyrillicExtraBold.ttf']
   ]
 };
 for (const [family,samples] of Object.entries(fontSamples)) {
-  for (const [style,usage,weight,localNames] of samples) {
+  for (const [style,usage,weight,filename] of samples) {
     const sample = document.createElement('article');
     sample.className = 'type-sample';
     const heading = document.createElement('h3');
@@ -712,13 +718,24 @@ for (const [family,samples] of Object.entries(fontSamples)) {
     let fontFile, activeFace, inputGeneration = 0;
     const save = button('Скачать файл',() => { if (fontFile) download(fontFile,fontFile.name); });
     save.hidden = true;
-    const alias = 'WafeFont' + family + style;
+    const alias = 'WafeFont' + family + weight;
+    const fontPath = './downloads/fonts/' + filename;
+    const original = archiveLink(fontPath,filename,'Скачать TTF');
+    original.setAttribute('aria-label','Скачать TTF · ' + el(family + 'Title').textContent + ' ' + style);
+    const previewPath = filename === 'ArialCyr-Bold.ttf' ? './previews/' + filename : fontPath;
+    const embeddedFace = new FontFace(alias,'url("' + previewPath + '")',{weight:String(weight)});
+    document.fonts.add(embeddedFace);
+    for (const node of [text,alphabet]) node.style.fontFamily = alias + ', sans-serif';
+    embeddedFace.loaded.catch(() => {
+      if (!inputGeneration) status.textContent = 'Для предпросмотра используется системный шрифт.';
+    });
     async function applyFont(source) {
       const face = await new FontFace(alias,source,{weight:String(weight)}).load();
       return face;
     }
     function useFace(face) {
       if (activeFace) document.fonts.delete(activeFace);
+      document.fonts.delete(embeddedFace);
       activeFace = face;
       document.fonts.add(face);
       for (const node of [text,alphabet]) node.style.fontFamily = alias + ', sans-serif';
@@ -739,17 +756,9 @@ for (const [family,samples] of Object.entries(fontSamples)) {
         if (generation === inputGeneration) status.textContent = 'Файл шрифта не удалось открыть.';
       }
     };
-    const local = localNames.map(name => 'local("' + name + '")').join(',');
-    applyFont(local).then(face => {
-      if (inputGeneration) return;
-      useFace(face);
-      status.textContent = 'Показан шрифт с вашего устройства.';
-    }).catch(() => {
-      if (!inputGeneration) status.textContent = 'Для предпросмотра используется системный шрифт.';
-    });
     const actions = document.createElement('div');
     actions.className = 'row';
-    actions.append(open,save);
+    actions.append(original,open,save);
     sample.append(heading,role,text,alphabet,status,input,actions);
     el(family + 'Samples').append(sample);
   }
