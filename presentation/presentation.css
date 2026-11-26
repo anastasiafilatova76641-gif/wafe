@@ -85,16 +85,10 @@ h3{font-size:clamp(1.22rem,2.4vw,1.8rem);letter-spacing:-.026em}
 .vertical-lockup .mark{width:min(132px,50%);margin-bottom:10px}
 .vertical-lockup .wordmark{width:min(228px,100%)}
 .vertical-lockup span{font-size:clamp(.68rem,1.8vw,1rem)}
-.material-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
-.material-grid .board{min-height:220px;color:white}
 .patterned{background:linear-gradient(130deg,#104197,#171a4d)}
 .patterned::before{content:"";position:absolute;z-index:-1;inset:-130px;background:url("media/sign-pattern.png") repeat 0 0/120px 63px;opacity:.5}
-.glass{background:radial-gradient(ellipse at 32% 90%,#102b5a,#090d20 74%)}
-.metal{background:radial-gradient(ellipse at 12% 5%,#697282,#1f232b 60%)}
 .effect-mark{height:100px;width:min(54%,220px);mask:var(--mark) center/contain no-repeat}
 .white-mark{background:#fff}
-.glass-mark{background:linear-gradient(142deg,#e0f3ff 7%,#478fff 22%,#122db2 38%,#071e6c 55%,#84d4ff 70%,#282f88 86%,#d3efff 99%)}
-.metal-mark{background:linear-gradient(143deg,#fff 0%,#949ca8 24%,#eff4fb 42%,#8a93a3 52%,#fff 70%,#a5adba 89%)}
 .rule-summary,.editorial,.construction{margin-top:28px}
 .rule-summary p,.editorial p,.construction p{margin-top:9px}
 .text-link{display:inline-block;color:var(--blue);font-weight:700;text-underline-offset:4px;margin-top:14px}
@@ -190,8 +184,6 @@ h3{font-size:clamp(1.22rem,2.4vw,1.8rem);letter-spacing:-.026em}
   .element-panel img{height:clamp(240px,69vw,345px);object-position:center 47%}
   .board{min-height:195px;padding:17px 12px 53px}
   .board figcaption{bottom:10px;left:12px;right:12px;line-height:1.3;font-size:.8rem}
-  .material-grid{grid-template-columns:1fr}
-  .material-grid .board{min-height:154px}
   .direction-grid,.applications{grid-template-columns:repeat(2,minmax(0,1fr))}
   .type-grid{grid-template-columns:1fr}
   .stationery figure{min-height:280px}
@@ -199,3 +191,37 @@ h3{font-size:clamp(1.22rem,2.4vw,1.8rem);letter-spacing:-.026em}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 html:not(.motion){scroll-behavior:auto}
+.symbol-meaning,.symbol-construction,.symbol-materials{margin-top:clamp(28px,5vw,58px)}
+.symbol-meaning-grid,.blueprint-grid,.material-examples{display:grid;gap:14px;margin-top:15px}
+.symbol-meaning-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.symbol-meaning-grid article{padding:clamp(15px,2.4vw,29px);background:#eaf0fc;border:1px solid var(--line);border-radius:15px}
+.symbol-motif{color:#234b9e;height:clamp(57px,9vw,107px);display:flex;align-items:center;margin-bottom:10px}
+.symbol-motif svg{width:min(100%,205px);height:100%}
+.symbol-motif img{width:auto;height:76%}
+.symbol-meaning-grid h4{font:600 clamp(1.16rem,2.5vw,1.6rem)/1.18 var(--display);margin:0 0 10px}
+.symbol-meaning-grid p{color:var(--muted)}
+.symbol-construction{padding:clamp(16px,4vw,40px);border-radius:19px;background:var(--navy);color:#f4f7ff}
+.symbol-construction .eyebrow{color:var(--bright)}
+.symbol-blueprint-intro,.blueprint-grid,.material-examples{grid-template-columns:repeat(2,minmax(0,1fr))}
+.symbol-blueprint-intro{display:grid;gap:18px;align-items:center}
+.symbol-blueprint-intro div:first-child>p:not(.eyebrow){color:#c4d3ee;margin-top:10px}
+.blueprint-link{display:inline-block;color:#b8dcff;text-underline-offset:4px;font-weight:700;margin-top:11px}
+.ratio{display:flex;align-items:center;gap:clamp(8px,2.4vw,24px);padding:14px;border:1px solid #435477;border-radius:12px;background:#15203a}
+.ratio svg{width:clamp(43px,9vw,105px);flex-shrink:0}
+.ratio p{margin:0;color:#d6e1f3}
+.ratio .formula{color:white;font:clamp(.94rem,2vw,1.58rem)/1.2 Georgia,serif;margin-top:6px}
+.blueprint-grid img{width:100%;height:auto}
+.blueprint-grid figcaption{color:#c4d3ee;font-size:.9rem;padding:9px 3px 0}
+.blueprint-measurements{margin:18px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.blueprint-measurements div{padding:8px 12px;background:#182642;border:1px solid #3a4c70;border-radius:8px}
+.blueprint-measurements dt{color:#a7d7ff;font-size:.84rem}
+.blueprint-measurements dd{margin:0;font-weight:700}
+.material-examples figure{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.material-examples img{width:100%;height:auto}
+.material-examples figcaption{display:grid;gap:4px;padding:12px 15px}
+.material-examples figcaption span{color:var(--muted)}
+.symbol-pattern{margin-top:14px;min-height:160px;color:#fff}
+@media(max-width:700px){
+  .symbol-meaning-grid,.symbol-blueprint-intro,.blueprint-grid,.material-examples{grid-template-columns:1fr}
+  .symbol-pattern{min-height:130px}
+}
