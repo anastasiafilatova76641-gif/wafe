@@ -8,6 +8,8 @@
 <title>Презентация брендбука — WAFE</title>
 <link rel="stylesheet" href="presentation.css">
 <script src="presentation.js" defer></script>
+<link rel="stylesheet" href="gallery.css">
+<script src="gallery.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">К презентации</a>
@@ -199,15 +201,113 @@
           <figcaption>Договор, бланк и версия для суббренда</figcaption>
         </figure>
       </div>
-      <div class="heading secondary-heading reveal"><h3>Примеры применения по направлениям</h3><p>Концептуальные визуализации для материалов, упаковки и маркировки.</p></div>
-      <div class="applications reveal">
-        <figure><div class="application-visual" data-division="home"><img src="media/concept-home.webp" alt="Климатическое оборудование в домашней обстановке" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/home/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Home · карточка товара</figcaption></figure>
-        <figure><div class="application-visual" data-division="service"><img src="media/concept-service.webp" alt="Инструменты на рабочей поверхности" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/service/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Service · сервисная карточка</figcaption></figure>
-        <figure><div class="application-visual" data-division="store"><img src="media/concept-store.webp" alt="Розничная упаковка" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/store/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Store · упаковка</figcaption></figure>
-        <figure><div class="application-visual" data-division="system"><img src="media/concept-system.webp" alt="Инженерное оборудование" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/system/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>System · паспорт оборудования</figcaption></figure>
-        <figure><div class="application-visual" data-division="trade"><img src="media/concept-trade.webp" alt="Транспортная коробка" loading="lazy"><div class="application-label"><img src="../downloads/symbol_with_logo_badge/color/trade/gradient/symbol.png" alt="" loading="lazy"></div></div><figcaption>Trade · маркировка отправления</figcaption></figure>
-      </div>
-      <a class="text-link" href="../#rules">Больше примеров в правилах →</a>
+      <section class="mockup-gallery" id="mockups" aria-labelledby="mockups-title">
+        <div class="heading secondary-heading reveal">
+          <h3 id="mockups-title">Примеры применения по направлениям</h3>
+          <p>Мокапы сайтов, документов, упаковки и фирменных носителей WAFE. Откройте изображение, чтобы рассмотреть детали.</p>
+        </div>
+        <nav class="mockup-jumps reveal" aria-label="Направления галереи">
+          <a href="#mockups-home">Home</a><a href="#mockups-service">Service</a><a href="#mockups-store">Store</a><a href="#mockups-trade">Trade</a>
+        </nav>
+                <article class="mockup-group reveal" id="mockups-home" style="--mockup-accent:#9B2727" aria-labelledby="mockups-home-title">
+          <div class="mockup-group-heading"><h4 id="mockups-home-title">Home</h4><p>Бытовая техника</p></div>
+          <div class="mockup-group-grid">
+            <article class="mockup-card featured">
+              <a class="mockup-card-link" href="media/mockups/home-catalog.png" data-title="Home · Баннер оптового каталога" aria-label="Увеличить · Home · Баннер оптового каталога">
+                <div class="mockup-image"><img src="media/mockups/home-catalog-preview.webp" alt="Home · Баннер оптового каталога" width="1450" height="753" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Баннер оптового каталога</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/home-kitchen.png" data-title="Home · Карточка техники в интерьере" aria-label="Увеличить · Home · Карточка техники в интерьере">
+                <div class="mockup-image"><img src="media/mockups/home-kitchen-preview.webp" alt="Home · Карточка техники в интерьере" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Карточка техники в интерьере</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/home-shipping.png" data-title="Home · Маркировка поставки" aria-label="Увеличить · Home · Маркировка поставки">
+                <div class="mockup-image"><img src="media/mockups/home-shipping-preview.webp" alt="Home · Маркировка поставки" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Маркировка поставки</span>
+              </a>
+            </article>
+          </div>
+        </article>
+        <article class="mockup-group reveal" id="mockups-service" style="--mockup-accent:#11754A" aria-labelledby="mockups-service-title">
+          <div class="mockup-group-heading"><h4 id="mockups-service-title">Service</h4><p>Сервис климатической техники</p></div>
+          <div class="mockup-group-grid">
+            <article class="mockup-card featured">
+              <a class="mockup-card-link" href="media/mockups/service-catalog.png" data-title="Service · Баннер сервисного направления" aria-label="Увеличить · Service · Баннер сервисного направления">
+                <div class="mockup-image"><img src="media/mockups/service-catalog-preview.webp" alt="Service · Баннер сервисного направления" width="1450" height="753" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Баннер сервисного направления</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/service-uniform.png" data-title="Service · Фирменная рабочая одежда" aria-label="Увеличить · Service · Фирменная рабочая одежда">
+                <div class="mockup-image"><img src="media/mockups/service-uniform-preview.webp" alt="Service · Фирменная рабочая одежда" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Фирменная рабочая одежда</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/service-report.png" data-title="Service · Отчёт о выполненных работах" aria-label="Увеличить · Service · Отчёт о выполненных работах">
+                <div class="mockup-image"><img src="media/mockups/service-report-preview.webp" alt="Service · Отчёт о выполненных работах" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Отчёт о выполненных работах</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/service-label.png" data-title="Service · Сервисная наклейка на оборудовании" aria-label="Увеличить · Service · Сервисная наклейка на оборудовании">
+                <div class="mockup-image"><img src="media/mockups/service-label-preview.webp" alt="Service · Сервисная наклейка на оборудовании" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Сервисная наклейка на оборудовании</span>
+              </a>
+            </article>
+          </div>
+        </article>
+        <article class="mockup-group reveal" id="mockups-store" style="--mockup-accent:#0087D2" aria-labelledby="mockups-store-title">
+          <div class="mockup-group-heading"><h4 id="mockups-store-title">Store</h4><p>Розничная и онлайн-продажа</p></div>
+          <div class="mockup-group-grid">
+            <article class="mockup-card featured">
+              <a class="mockup-card-link" href="media/mockups/store-catalog.png" data-title="Store · Главная страница интернет-магазина" aria-label="Увеличить · Store · Главная страница интернет-магазина">
+                <div class="mockup-image"><img src="media/mockups/store-catalog-preview.webp" alt="Store · Главная страница интернет-магазина" width="1333" height="955" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Главная страница интернет-магазина</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/store-showroom.png" data-title="Store · Стойка в шоуруме" aria-label="Увеличить · Store · Стойка в шоуруме">
+                <div class="mockup-image"><img src="media/mockups/store-showroom-preview.webp" alt="Store · Стойка в шоуруме" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Стойка в шоуруме</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/store-order.png" data-title="Store · Маркировка заказа для самовывоза" aria-label="Увеличить · Store · Маркировка заказа для самовывоза">
+                <div class="mockup-image"><img src="media/mockups/store-order-preview.webp" alt="Store · Маркировка заказа для самовывоза" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Маркировка заказа для самовывоза</span>
+              </a>
+            </article>
+          </div>
+        </article>
+        <article class="mockup-group reveal" id="mockups-trade" style="--mockup-accent:#4A20BC" aria-labelledby="mockups-trade-title">
+          <div class="mockup-group-heading"><h4 id="mockups-trade-title">Trade</h4><p>Оптовые поставки климатической техники</p></div>
+          <div class="mockup-group-grid">
+            <article class="mockup-card featured">
+              <a class="mockup-card-link" href="media/mockups/trade-catalog.png" data-title="Trade · Баннер оптового каталога" aria-label="Увеличить · Trade · Баннер оптового каталога">
+                <div class="mockup-image"><img src="media/mockups/trade-catalog-preview.webp" alt="Trade · Баннер оптового каталога" width="1450" height="753" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Баннер оптового каталога</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/trade-spec.png" data-title="Trade · Спецификация и ведомость оборудования" aria-label="Увеличить · Trade · Спецификация и ведомость оборудования">
+                <div class="mockup-image"><img src="media/mockups/trade-spec-preview.webp" alt="Trade · Спецификация и ведомость оборудования" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Спецификация и ведомость оборудования</span>
+              </a>
+            </article>
+            <article class="mockup-card">
+              <a class="mockup-card-link" href="media/mockups/trade-shipping.png" data-title="Trade · Маркировка грузового места" aria-label="Увеличить · Trade · Маркировка грузового места">
+                <div class="mockup-image"><img src="media/mockups/trade-shipping-preview.webp" alt="Trade · Маркировка грузового места" width="1450" height="967" loading="lazy"><span class="mockup-zoom-label" aria-hidden="true">Увеличить</span></div>
+                <span class="mockup-caption">Маркировка грузового места</span>
+              </a>
+            </article>
+          </div>
+        </article>
+      </section>
     </div>
   </section>
   <section class="chapter shell" id="digital">
@@ -225,5 +325,25 @@
     <div class="shell reveal"><p class="eyebrow">Единый стиль WAFE</p><h2>Материалы для работы</h2><p>В каталоге доступны 40 вариантов айдентики. Выберите направление, композицию и формат файла.</p><div class="hero-actions"><a class="cta" href="../#catalog">Открыть каталог</a><a class="soft-button" href="../#rules">Правила</a><a class="soft-button" href="../#fonts">Шрифты</a><a class="soft-button" href="#main">В начало ↑</a></div></div>
   </footer>
 </main>
+<dialog class="mockup-viewer" id="mockup-viewer" aria-labelledby="mockup-viewer-title">
+  <header class="mockup-viewer-bar">
+    <div>
+      <h2 id="mockup-viewer-title"></h2>
+      <p id="mockup-viewer-position" aria-live="polite"></p>
+    </div>
+    <button type="button" data-viewer-close autofocus>Закрыть</button>
+  </header>
+  <div class="mockup-viewer-stage">
+    <div class="mockup-viewer-viewport" tabindex="0" role="region" aria-label="Изображение. В полном размере прокручивайте область, чтобы рассмотреть детали.">
+      <img alt="">
+    </div>
+  </div>
+  <footer class="mockup-viewer-controls">
+    <button type="button" data-viewer-prev aria-label="Предыдущий мокап">←</button>
+    <button type="button" data-viewer-next aria-label="Следующий мокап">→</button>
+    <button type="button" data-viewer-zoom aria-pressed="false">Полный размер</button>
+    <a data-viewer-original target="_blank" rel="noopener">Открыть оригинал</a>
+  </footer>
+</dialog>
 </body>
 </html>
