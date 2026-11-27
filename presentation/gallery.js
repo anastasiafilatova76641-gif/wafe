@@ -36,7 +36,7 @@ if (mockupViewer && mockupLinks.length && typeof mockupViewer.showModal === 'fun
     fullImage.alt = image.alt;
     fullImage.src = link.href;
     original.href = link.href;
-    zoom.disabled = !fullImage.complete || !fullImage.naturalWidth;
+    zoom.setAttribute('aria-disabled',String(!fullImage.complete || !fullImage.naturalWidth));
     updateZoom(false);
   }
 
@@ -50,12 +50,14 @@ if (mockupViewer && mockupLinks.length && typeof mockupViewer.showModal === 'fun
     });
   });
 
-  fullImage.addEventListener('load',() => { zoom.disabled = false; });
-  fullImage.addEventListener('error',() => { zoom.disabled = true; });
+  fullImage.addEventListener('load',() => { zoom.setAttribute('aria-disabled','false'); });
+  fullImage.addEventListener('error',() => { zoom.setAttribute('aria-disabled','true'); });
   close.addEventListener('click',()=>mockupViewer.close());
   prev.addEventListener('click',()=>showMockup(current-1));
   next.addEventListener('click',()=>showMockup(current+1));
-  zoom.addEventListener('click',()=>updateZoom(!viewport.classList.contains('actual')));
+  zoom.addEventListener('click',() => {
+    if (zoom.getAttribute('aria-disabled') !== 'true') updateZoom(!viewport.classList.contains('actual'));
+  });
   mockupViewer.addEventListener('close',()=>opener?.focus({preventScroll:true}));
   mockupViewer.addEventListener('click',event => {
     if (event.target === mockupViewer) {

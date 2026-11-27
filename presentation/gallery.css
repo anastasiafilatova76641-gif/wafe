@@ -46,6 +46,7 @@
   color:white;background:#243252;border-radius:8px;text-decoration:none;white-space:nowrap
 }
 .mockup-viewer button:hover,.mockup-viewer-controls a:hover{background:#32426c}
+.mockup-viewer button[aria-disabled=true]{opacity:.55;cursor:default}
 .mockup-viewer-controls{justify-content:center;flex-wrap:wrap}
 .mockup-viewer-stage{min-width:0;min-height:0;padding:6px;background:#080e1d}
 .mockup-viewer-viewport{width:100%;height:100%;display:grid;grid-template: minmax(0,1fr) / minmax(0,1fr);place-items:center;overflow:auto}
@@ -58,3 +59,9 @@
   .mockup-viewer-bar,.mockup-viewer-controls{padding:7px 9px}
   .mockup-viewer-controls a,.mockup-viewer button{font-size:.82rem;padding-inline:8px}
 }
+.mockup-master-heading{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:10px 20px;margin-bottom:14px
+}
+.mockup-master-heading .mockup-group-heading{margin:0}
+.mockup-master-heading img{width:min(100%,250px);height:auto}
