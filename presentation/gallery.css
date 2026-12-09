@@ -8,6 +8,7 @@
 }
 .mockup-jumps a:hover{background:#e3ebff}
 .mockup-group + .mockup-group{border-top:1px solid var(--line);margin-top:40px;padding-top:28px}
+#mockups-inline{scroll-margin-top:94px}
 .mockup-group-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 13px;margin-bottom:14px}
 .mockup-group-heading h4{font:600 clamp(1.35rem,3vw,2.1rem)/1.12 var(--display);margin:0}
 .mockup-group-heading h4::before{
