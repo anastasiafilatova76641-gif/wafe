@@ -105,6 +105,8 @@ h3{font-size:clamp(1.22rem,2.4vw,1.8rem);letter-spacing:-.026em}
 .construction-line{width:100%;border-bottom:1px dashed #7592c5}
 .construction-visual figcaption{font-size:.79rem;color:var(--muted)}
 .inline-lockups{margin-top:28px;scroll-margin-top:94px}
+.inline-lockup-option{margin-top:18px}
+.inline-lockup-option h4{margin:0;color:var(--muted)}
 .inline-lockup-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:12px}
 .inline-lockup-grid>div{flex:0 1 calc((100% - 24px)/3);min-width:min(100%,250px);display:grid;place-items:center;padding:clamp(16px,2.4vw,27px);background:#fff;border:1px solid var(--line);border-radius:14px}
 .inline-lockup-grid img{display:block;width:100%;height:44px;object-fit:contain}
