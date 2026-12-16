@@ -85,10 +85,6 @@ h3{font-size:clamp(1.22rem,2.4vw,1.8rem);letter-spacing:-.026em}
 .vertical-lockup .mark{width:min(132px,50%);margin-bottom:10px}
 .vertical-lockup .wordmark{width:min(228px,100%)}
 .vertical-lockup span{font-size:clamp(.68rem,1.8vw,1rem)}
-.patterned{background:linear-gradient(130deg,#104197,#171a4d)}
-.patterned::before{content:"";position:absolute;z-index:-1;inset:-130px;background:url("media/sign-pattern.png") repeat 0 0/120px 63px;opacity:.5}
-.effect-mark{height:100px;width:min(54%,220px);mask:var(--mark) center/contain no-repeat}
-.white-mark{background:#fff}
 .rule-summary,.editorial,.construction{margin-top:28px}
 .rule-summary p,.editorial p,.construction p{margin-top:9px}
 .text-link{display:inline-block;color:var(--blue);font-weight:700;text-underline-offset:4px;margin-top:14px}
@@ -152,11 +148,11 @@ h3{font-size:clamp(1.22rem,2.4vw,1.8rem);letter-spacing:-.026em}
 .motion .hero-art img:nth-child(2){animation-delay:100ms}
 .motion .hero-art img:nth-child(3){animation-delay:200ms}
 .motion .hero-art img:nth-child(4){animation-delay:300ms}
-.motion .patterned::before{animation:pattern-drift 24s linear infinite}
+.motion .pattern-art::before{animation:pattern-drift 36s linear infinite}
 .motion .reveal.waiting{opacity:0;transform:translateY(24px)}
 .motion .reveal{transition:opacity .6s ease,transform .6s ease}
 .motion .element-panel:not([hidden]) .element-copy{animation:element-in .44s both}
-@keyframes pattern-drift{to{background-position:240px 63px}}
+@keyframes pattern-drift{to{background-position-x:var(--pattern-width)}}
 @keyframes arrive{from{opacity:0;translate:0 20px}to{opacity:1;translate:0 0}}
 @keyframes element-in{from{opacity:0;translate:0 9px}to{opacity:1;translate:0 0}}
 @media(max-width:950px){
@@ -218,8 +214,20 @@ html:not(.motion){scroll-behavior:auto}
 .material-examples img{width:100%;height:auto}
 .material-examples figcaption{display:grid;gap:4px;padding:12px 15px}
 .material-examples figcaption span{color:var(--muted)}
-.symbol-pattern{margin-top:14px;min-height:160px;color:#fff}
+.symbol-pattern{margin-top:14px}
+.pattern-art{
+  --pattern-width:clamp(72px,8vw,104px);
+  position:relative;isolation:isolate;display:grid;place-items:center;
+  width:100%;min-height:176px;aspect-ratio:6/1;border-radius:18px;overflow:hidden;
+  background:radial-gradient(ellipse at bottom left,#0c77c7,#191e4c 83%)
+}
+.pattern-art::before{
+  content:"";position:absolute;z-index:-1;inset:0;
+  background:url("media/sign-pattern.png?v=2") repeat 0 center/var(--pattern-width) auto;
+  opacity:.14
+}
+.pattern-mark{width:min(42%,220px);aspect-ratio:2/1;background:#fff;mask:var(--mark) center/contain no-repeat}
+.symbol-pattern figcaption{margin:8px 2px 0;color:var(--muted);font-size:.88rem}
 @media(max-width:700px){
   .symbol-meaning-grid,.symbol-blueprint-intro,.blueprint-grid,.material-examples{grid-template-columns:1fr}
-  .symbol-pattern{min-height:130px}
 }
